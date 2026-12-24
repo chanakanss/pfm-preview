@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Activities — Pattaya Floating Market</title>
+<meta name="description" content="Things to do and shows at Pattaya Floating Market.">
+<meta name="robots" content="noindex">
+<!-- DRAFT PREVIEW (phase 1). Layout follows muangboranmuseum.com/en. Text comes from js/i18n.js; prices, show times and the poster from js/content.js.
+     Remove the "noindex" line above when the site goes live. -->
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<meta name="theme-color" content="#1d1d1b">
+<!-- Share preview (Facebook, LINE, WhatsApp, X). The links use the planned address, so they only work once the site is live there. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pattaya Floating Market">
+<meta property="og:title" content="Activities — Pattaya Floating Market">
+<meta property="og:description" content="Things to do and shows at Pattaya Floating Market.">
+<meta property="og:url" content="https://www.pattayafloatingmarket.com/activities.html">
+<meta property="og:image" content="https://www.pattayafloatingmarket.com/images/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="css/site.css?v=35">
+</head>
+<body class="inner" data-page="" data-title="ap_title">
+<header class="top" id="top"></header>
+<main>
+<!-- Activities page. Cards are drawn by js/site.js from the "activities" and "shows" lists in js/content.js. -->
+<section class="ipage">
+  <div class="wrap">
+    <figure><img src="images/pfm/flower-bridge.jpg" alt="Visitors in Thai dress on the flower bridge"></figure>
+    <div>
+      <h1 data-t="ap_title"></h1>
+      <p data-t="ap_intro"></p>
+      <p class="nextline" data-nextline></p>
+      <div class="cta"><a class="btn gold" href="#todo" data-t="act_paid_h"></a><a class="btn" href="#onwater" data-t="act_shows_h"></a></div>
+    </div>
+  </div>
+</section>
+<section class="isec light" id="todo"><div class="wrap">
+  <h2 data-t="act_paid_h"></h2>
+  <div class="acts" id="acts"></div>
+  <p class="note" data-t="listed_note"></p>
+</div></section>
+<section class="isec mist" id="onwater"><div class="wrap">
+  <h2><span data-t="act_shows_h"></span> <span data-sample="times"></span></h2>
+  <div class="acts" id="actshows"></div>
+</div></section>
+</main>
+<script src="js/content.js?v=39"></script>
+<script src="js/i18n.js?v=34"></script>
+<script src="js/site.js?v=36"></script>
+</body>
+</html>

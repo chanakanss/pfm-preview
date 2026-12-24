@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tickets and prices — Pattaya Floating Market</title>
+<meta name="description" content="Ticket prices and booking for Pattaya Floating Market.">
+<meta name="robots" content="noindex">
+<!-- DRAFT PREVIEW (phase 1). Layout follows muangboranmuseum.com/en. Text comes from js/i18n.js; prices, show times and the poster from js/content.js.
+     Remove the "noindex" line above when the site goes live. -->
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<meta name="theme-color" content="#1d1d1b">
+<!-- Share preview (Facebook, LINE, WhatsApp, X). The links use the planned address, so they only work once the site is live there. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pattaya Floating Market">
+<meta property="og:title" content="Tickets and prices — Pattaya Floating Market">
+<meta property="og:description" content="Ticket prices and booking for Pattaya Floating Market.">
+<meta property="og:url" content="https://www.pattayafloatingmarket.com/tickets.html">
+<meta property="og:image" content="https://www.pattayafloatingmarket.com/images/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="css/site.css?v=35">
+</head>
+<body class="inner" data-page="" data-title="tp_title">
+<header class="top" id="top"></header>
+<main>
+<section class="ipage">
+  <div class="wrap">
+    <figure><img src="images/pfm/long-boat.jpg" alt="Long boat on the canal"></figure>
+    <div>
+      <h1 data-t="tp_title"></h1>
+      <p data-info="hours"></p>
+      <p data-sample="prices"></p>
+      <div class="tix" id="tix"></div>
+      <div class="tix" id="addons"></div>
+      <div class="cta"><button type="button" class="btn gold" data-book data-t="choose_date"></button><a class="btn" href="#compare" data-t="sub_cmp"></a></div>
+    </div>
+  </div>
+</section>
+<nav class="subnav" aria-label="Sections"><div class="wrap">
+  <a href="#compare" data-t="sub_cmp"></a><a href="#included" data-t="sub_incl"></a><a href="#questions" data-t="sub_faq"></a>
+</div></nav>
+<section class="isec light" id="compare"><div class="wrap">
+  <h2><span data-t="cmp_h"></span> <span data-sample="prices"></span></h2>
+  <div class="acts" id="pkgs"></div>
+</div></section>
+<section class="isec mist" id="included"><div class="wrap">
+  <h2 data-t="incl_h"></h2>
+  <ul class="incl"><li data-t="incl1"></li><li data-t="incl2"></li><li data-t="incl3"></li><li data-t="incl4"></li></ul>
+</div></section>
+<section class="isec light" id="questions"><div class="wrap">
+  <h2 data-t="faq_h"></h2>
+  <div class="faq"><details><summary data-t="q1"></summary><p data-t="a1"></p></details><details><summary data-t="q2"></summary><p data-t="a2"></p></details><details><summary data-t="q3"></summary><p data-t="a3"></p></details><details><summary data-t="q4"></summary><p data-t="a4"></p></details><details><summary data-t="q5"></summary><p data-t="a5"></p></details></div>
+</div></section>
+</main>
+<script src="js/content.js?v=39"></script>
+<script src="js/i18n.js?v=34"></script>
+<script src="js/site.js?v=36"></script>
+</body>
+</html>
